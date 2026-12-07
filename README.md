@@ -1,6 +1,7 @@
 # Updatecli Helm Charts
 
 [![Release Charts](https://github.com/updatecli/charts/actions/workflows/release.yml/badge.svg)](https://github.com/updatecli/charts/actions/workflows/release.yml)
+[![Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/udash)](https://artifacthub.io/packages/search?repo=udash)
 
 This repository contains the official [Helm](https://helm.sh/) charts for the [Updatecli](https://www.updatecli.io/) project.
 
