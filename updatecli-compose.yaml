@@ -18,7 +18,7 @@ policies:
 
   - name: Update Helm Charts
     id: helm
-    policy: ghcr.io/updatecli/policies/autodiscovery/helm:0.10.0@sha256:c6b630e644bd996e9dd41f8e3baa3a0ec46b95fdb6476545d61d555050c52b42
+    policy: ghcr.io/updatecli/policies/autodiscovery/helm:0.11.0@sha256:fcadf6a005035c793567b6cef59a9f375eccf33e3f789f3cdc213938a7f03942
 
   - name: Update GitHub Actions
     id: gha
