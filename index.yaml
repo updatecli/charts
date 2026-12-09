@@ -3,6 +3,17 @@ entries:
   udash:
   - apiVersion: v2
     appVersion: 0.1.0
+    created: "2026-12-09T09:31:30.444418602Z"
+    description: Udash, the Updatecli DASHboard
+    digest: dd9e4f162fc7df03ec802d0154006c121bb95006c59b01e0e673b3a7b8be60bd
+    icon: https://www.updatecli.io/images/updatecli_transparent.png
+    name: udash
+    type: application
+    urls:
+    - https://github.com/updatecli/charts/releases/download/udash-0.48.0/udash-0.48.0.tgz
+    version: 0.48.0
+  - apiVersion: v2
+    appVersion: 0.1.0
     created: "2026-12-09T08:22:19.930450166Z"
     description: Udash, the Updatecli DASHboard
     digest: 38759f8eca470ec21f670762a43d950417ab085ab34d3839ee25549b46165cf2
@@ -1129,4 +1140,4 @@ entries:
     urls:
     - https://github.com/updatecli/charts/releases/download/udash-agent-0.1.0/udash-agent-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-09T08:22:20.300272707Z"
+generated: "2026-12-09T09:31:30.444589972Z"
