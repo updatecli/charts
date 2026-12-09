@@ -10,19 +10,19 @@ policies:
 
   - name: Update Updatecli policies
     id: updatecli
-    policy: ghcr.io/updatecli/policies/updatecli/autodiscovery:0.9.0@sha256:67026697434a99f6e01a662caa662e8ed02e39e8abf8f7399ab673d113abb360
+    policy: ghcr.io/updatecli/policies/updatecli/autodiscovery:0.10.0@sha256:c5e2e144aeb8132741c208c77fa0aaae80eb6e1e608c78f618dc29ee8cc582a1
 
   - name: Handle Updatecli version in GitHub action
     id: updatecli
-    policy: ghcr.io/updatecli/policies/updatecli/githubaction:0.10.0@sha256:666a807c7e1f260fa3d9357fd2b60c57f5dedbd6f29f97b6f82d882ed4058608
+    policy: ghcr.io/updatecli/policies/updatecli/githubaction:0.11.0@sha256:c0874fc70f7ce7061809f28f6b3a0c044d140c1e104535864e4d4efea2550452
 
   - name: Update Helm Charts
     id: helm
-    policy: ghcr.io/updatecli/policies/autodiscovery/helm:0.10.0@sha256:c6b630e644bd996e9dd41f8e3baa3a0ec46b95fdb6476545d61d555050c52b42
+    policy: ghcr.io/updatecli/policies/autodiscovery/helm:0.11.0@sha256:fcadf6a005035c793567b6cef59a9f375eccf33e3f789f3cdc213938a7f03942
 
   - name: Update GitHub Actions
     id: gha
-    policy: ghcr.io/updatecli/policies/autodiscovery/githubaction:0.5.0@sha256:7dd97c132950994dc3fb89e0bc77037358e9168d8e6980705b2a06e444270626
+    policy: ghcr.io/updatecli/policies/autodiscovery/githubaction:0.6.0@sha256:a0f7051be30e59efa1d9419e5469be6379b3a8746ccd125c7af250711d1d6ca3
     valuesinline:
       spec:
         digest: true
