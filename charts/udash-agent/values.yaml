@@ -10,7 +10,7 @@ images:
     # -- Image pull policy for the agent image.
     pullPolicy: IfNotPresent
     # -- Overrides the image tag whose default is the chart appVersion.
-    tag: v0.126.0@sha256:2f1f0e4f731ed1011230316ae4820f11b43806adbda17613ed4454a0d1f91838
+    tag: v0.127.0@sha256:2dcceac5c39339e094c5943c9570509f833aa98502cadaf3fd5c6e232ce1e0f6
     # -- Command override for the agent container.
     command:
       - "updatecli"
