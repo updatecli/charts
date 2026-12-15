@@ -554,6 +554,18 @@ entries:
   udash-agent:
   - apiVersion: v2
     appVersion: v0.21.1
+    created: "2026-12-15T11:36:16.498409509Z"
+    description: Udash Agent, is the Updatecli DASHboard agent running Updatecli to
+      check your repositories updates.
+    digest: 45ee72de2507882828dd5ce3782145a83c5e4a6fdc60e8e644416ab82558fb1b
+    icon: https://www.updatecli.io/images/updatecli_transparent.png
+    name: udash-agent
+    type: application
+    urls:
+    - https://github.com/updatecli/charts/releases/download/udash-agent-0.53.0/udash-agent-0.53.0.tgz
+    version: 0.53.0
+  - apiVersion: v2
+    appVersion: v0.21.1
     created: "2026-12-09T08:22:20.299580444Z"
     description: Udash Agent, is the Updatecli DASHboard agent running Updatecli to
       check your repositories updates.
@@ -1140,4 +1152,4 @@ entries:
     urls:
     - https://github.com/updatecli/charts/releases/download/udash-agent-0.1.0/udash-agent-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-09T09:31:30.444589972Z"
+generated: "2026-12-15T11:36:16.498580511Z"
